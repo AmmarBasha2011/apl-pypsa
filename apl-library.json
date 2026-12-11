@@ -1,0 +1,20 @@
+{
+  "name": "pypsa",
+  "package": "pypsa",
+  "version": "1.0.0",
+  "title": "مكتبة pypsa للغة APL",
+  "description": "مكتبة pypsa للغة APL. كلمات عربية للغة APL تلف حزمة pypsa.",
+  "entry": "pypsa_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pypsa"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pypsa"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pypsa"
+}
